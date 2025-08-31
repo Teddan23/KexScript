@@ -1,0 +1,13 @@
+name: KexTestScript
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12.3
+  - requests
+  - azure-monitor-query
+  - azure-identity
+  - pip
+  - pip:
+      - httpx
+      - python-dotenv

@@ -1,0 +1,1 @@
+In this folder all the results will be stored. All the results are stored in both CSV format and in JSON format.
